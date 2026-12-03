@@ -1,4 +1,4 @@
-import{D as e,E as t,_ as n,f as r,i,k as a,m as o,n as s,t as c,u as l,y as u}from"./index-PT1hrz2Q.js";import{t as d}from"./devices-Bxwf2n0P.js";var f={class:`detail`},p={class:`header`},m={class:`message`},h=c(o({__name:`Detail`,setup(o){let c=s(),h=d(),{transformerRoom1:g,transformerRoom2:_,transformerRoom4:v,connected:y}=i(h),b=t({id:0,room:``,caption:``,drawer:``}),x=t();b.value=window.history.state,x.value=b.value.room==`transformerRoom1`?g:b.value.room==`transformerRoom2`?_:v,n(()=>{y.value||h.initMQTT()});let S=()=>{let e=`
+import{D as e,E as t,_ as n,f as r,i,k as a,m as o,n as s,t as c,u as l,y as u}from"./index-CWGc1MRF.js";import{t as d}from"./devices-DFAYOHJ3.js";var f={class:`detail`},p={class:`header`},m={class:`message`},h=c(o({__name:`Detail`,setup(o){let c=s(),h=d(),{transformerRoom1:g,transformerRoom2:_,transformerRoom4:v,connected:y}=i(h),b=t({id:0,room:``,caption:``,drawer:``}),x=t();b.value=window.history.state,x.value=b.value.room==`transformerRoom1`?g:b.value.room==`transformerRoom2`?_:v,n(()=>{y.value||h.initMQTT()});let S=()=>{let e=`
   ${b.value.caption}
   柜号drawer=${b.value.drawer}
   地址id=${b.value.id}
